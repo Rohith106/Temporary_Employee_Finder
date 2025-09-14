@@ -1,0 +1,46 @@
+{
+  "name": "job-portal",
+  "version": "1.0.0",
+  "description": "A comprehensive job portal application with React frontend and Express backend",
+  "main": "setup.js",
+  "scripts": {
+    "setup": "node setup.js",
+    "install-all": "cd server && npm install && cd ../client && npm install",
+    "dev": "concurrently \"cd server && npm run dev\" \"cd client && npm run dev\"",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start",
+    "test": "cd server && npm test && cd ../client && npm test",
+    "lint": "cd server && npm run lint && cd ../client && npm run lint",
+    "clean": "rimraf server/node_modules client/node_modules server/dist client/dist",
+    "reset": "npm run clean && npm run install-all"
+  },
+  "keywords": [
+    "job-portal",
+    "react",
+    "express",
+    "mysql",
+    "sequelize",
+    "nodejs",
+    "javascript",
+    "recruitment",
+    "careers"
+  ],
+  "author": "Job Portal Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "rimraf": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/job-portal.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/job-portal/issues"
+  },
+  "homepage": "https://github.com/your-username/job-portal#readme"
+}
